@@ -129,10 +129,10 @@ import burp.*;
            `// Log the response details to the output console `
            `this.callbacks.printOutput("Received Response: " + statusCode + " " + statusText); `
            `this.callbacks.printOutput("Response Body:\n" + responseBody + "\n\n"); `
+       `}` 
+   `}`
+`}` 
 
-       `} `
-   `} `
-`} `
 **Step 5: Register the plugin with Burp Suite** 
 
 > * Next, you need to register your plugin with Burp Suite:
